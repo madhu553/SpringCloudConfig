@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="CardsApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <option name="MAIN_CLASS_NAME" value="com.eazybytes.Cards.CardsApplication" />
+    <module name="Cards" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.Cards.CardsApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
